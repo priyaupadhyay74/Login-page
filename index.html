@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tejastra Aeromodeling - Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e40af);
+}
+
+.login-container{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.logo h1{
+    color:#1e40af;
+    font-size:30px;
+}
+
+.logo p{
+    color:#666;
+    font-size:14px;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:600;
+}
+
+.input-group input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#1e40af;
+}
+
+.btn{
+    width:100%;
+    padding:12px;
+    background:#1e40af;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#16379a;
+}
+
+.signup{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+}
+
+.signup a{
+    color:#1e40af;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.plane-icon{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="plane-icon">✈️</div>
+
+    <div class="logo">
+        <h1>Tejastra Aeromodeling</h1>
+        <p>Innovation Through Flight</p>
+    </div>
+
+    <form>
+
+        <div class="input-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+        </div>
+
+        <div class="options">
+            <label>
+                <input type="checkbox">
+                Remember Me
+            </label>
+
+            <a href="#">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+
+    </form>
+
+    <div class="signup">
+        Don't have an account?
+        <a href="#">Register</a>
+    </div>
+
+</div>
+
+</body>
+</html>
